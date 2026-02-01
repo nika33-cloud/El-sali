@@ -418,11 +418,6 @@ const Hero = () => {
                 placeholder="Email Address"
                 className="border rounded-lg px-4 py-2 w-full text-sm border-gray-300"
               />
-              <input
-                type="password"
-                placeholder="Password"
-                className="border rounded-lg px-4 py-2 w-full text-sm border-gray-300"
-              />
               <textarea
                 type="text"
                 placeholder="Tell us how we can help you..."
